@@ -14,7 +14,6 @@ def download_file(url: str, save_path: str):
             unit="B",
             unit_scale=True,
             unit_divisor=1024,
-            desc="下载中",
         ) as pbar:
             for chunk in response.iter_content(chunk_size=block_size):
                 if chunk:
@@ -23,6 +22,6 @@ def download_file(url: str, save_path: str):
 
 if __name__ == "__main__":
     download_file(
-        "https://example.com/file.zip",
-        "file.zip",
+        "https://ghproxy.io/github.com/MRTangwin8/TheGodBBSLauncher/releases/download/v0.4.3/GodBBSLauncher_0.4.3_x64-setup.exe",
+        "./GodBBSLauncher_0.4.3_x64-setup.exe",
     )
