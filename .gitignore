@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# 示例代码下载的文件
+GodBBSLauncher_*
