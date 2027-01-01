@@ -2,6 +2,14 @@ import requests
 from tqdm import tqdm
 
 def download_file(url: str, save_path: str):
+    """
+    带进度条下载文件函数
+    Args:
+        url(str): 文件下载url
+        save_path(str): 保存路径
+    Returns:
+        无返回值
+    """
     # stream=True：不一次性把整个文件读进内存
     with requests.get(url, stream=True, timeout=30) as response:
         response.raise_for_status()
