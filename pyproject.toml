@@ -1,7 +1,7 @@
 [project]
 name = "retrieve-kit-python"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Python library that download file(s) with progress bars"
 readme = "README.md"
 authors = [
     { name = "红温的鼠鼠7891", email = "pystart@qq.com" }
@@ -11,6 +11,16 @@ dependencies = [
     "requests>=2.34.2",
     "tqdm>=4.70.2",
 ]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+keywords = ["http"]
+
+[project.urls]
+Repository = "https://github.com/AngryMouse7891/retrieve-kit-python.git"
+Issues = "https://github.com/AngryMouse7891/retrieve-kit-python/issues"
 
 [project.scripts]
 retrieve-kit-python = "retrieve_kit_python:main"
