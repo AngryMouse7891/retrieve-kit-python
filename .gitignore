@@ -11,3 +11,6 @@ wheels/
 
 # 示例代码下载的文件
 GodBBSLauncher_*
+
+# JetBrains IDE 配置
+.idea/
